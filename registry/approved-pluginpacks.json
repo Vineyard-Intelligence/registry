@@ -3588,6 +3588,18 @@
     }
   },
   {
+    "identifier": "run.vineyard.pluginpacks.scanmalware",
+    "repo": "Vineyard-Intelligence/pluginpack-scanmalware",
+    "ref": "f78f2990a6b585d452f40f0a995fd97bd4f885df",
+    "path": "plugins/scanmalware.manifest.json",
+    "version": "0.1.0",
+    "approved_at": "2026-11-30",
+    "sha256": "cc50aa30954a75f9d978b15341f4502edc9aaadf5482cd9500f48cd0adbce10d",
+    "bundle_sha256": {
+      "dist/pack.mjs": "eee6029faf4110a8a5bb287f61b2e726fb6639958e2d6eb6803c768c3de63927"
+    }
+  },
+  {
     "identifier": "run.vineyard.pluginpacks.shared_attribute_clustering",
     "repo": "Vineyard-Intelligence/pluginpack-shared-attribute-clustering",
     "ref": "0102ed0e73db66855c800ecdda3e8eb38a032bb3",
