@@ -618,6 +618,35 @@
     "verified": true
   },
   {
+    "identifier": "run.vineyard.pluginpacks.scanmalware",
+    "content_type": "vineyard:pluginpack",
+    "name": "Scanmalware (under test)",
+    "author": "VINEYARD",
+    "summary": "Pivots on ScanMalware's public URL-scan corpus: similar pages, shared tracking IDs and favicons, domain scan history, and the evidence of an existing scan. One plugin reads a scan you already have the link for. Never submits one.",
+    "repo": "Vineyard-Intelligence/pluginpack-scanmalware",
+    "ref": "f78f2990a6b585d452f40f0a995fd97bd4f885df",
+    "path": "plugins/scanmalware.manifest.json",
+    "version": "0.1.0",
+    "platforms": [
+      "desktop",
+      "web"
+    ],
+    "scopes_summary": {
+      "network": true,
+      "graph_write": true,
+      "secret_config": true
+    },
+    "plugin_count": 7,
+    "icon": "radar",
+    "typepacks": [
+      "run.vineyard.typepacks.cryptocurrency",
+      "run.vineyard.typepacks.identity",
+      "run.vineyard.typepacks.infrastructure",
+      "run.vineyard.typepacks.threat"
+    ],
+    "verified": true
+  },
+  {
     "identifier": "run.vineyard.pluginpacks.shared_attribute_clustering",
     "content_type": "vineyard:pluginpack",
     "name": "Shared-Attribute Clustering",
