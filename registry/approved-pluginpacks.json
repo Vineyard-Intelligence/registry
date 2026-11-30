@@ -3602,6 +3602,18 @@
   {
     "identifier": "run.vineyard.pluginpacks.scanmalware",
     "repo": "Vineyard-Intelligence/pluginpack-scanmalware",
+    "ref": "d39d19225f7211884aeeb8638f170ef9b66c4637",
+    "path": "plugins/scanmalware.manifest.json",
+    "version": "0.1.2",
+    "approved_at": "2026-11-30",
+    "sha256": "2439762137dc82ca2b90dab353e72c4468f6507294269354d6eba622fcd58a4e",
+    "bundle_sha256": {
+      "dist/pack.mjs": "502cfdd2894b048353a23ed3035062c4f3112fcabf47df0eb979d69d2fba2521"
+    }
+  },
+  {
+    "identifier": "run.vineyard.pluginpacks.scanmalware",
+    "repo": "Vineyard-Intelligence/pluginpack-scanmalware",
     "ref": "f78f2990a6b585d452f40f0a995fd97bd4f885df",
     "path": "plugins/scanmalware.manifest.json",
     "version": "0.1.0",
