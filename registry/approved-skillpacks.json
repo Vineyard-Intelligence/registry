@@ -385,5 +385,14 @@
     "version": "2.5.2",
     "approved_at": "2026-11-09",
     "sha256": "a991969aaf1f8133a8195890570827a6c5e3b49012fc21713e06c7f4e2c36b20"
+  },
+  {
+    "identifier": "run.vineyard.skillpacks.infra_pivot",
+    "repo": "Vineyard-Intelligence/skillpack-infrastructure-pivoting",
+    "ref": "e815866beadde163188de6949a26090cd1d1c634",
+    "path": "skillpacks/infra-pivot.skill.json",
+    "version": "2.6.0",
+    "approved_at": "2026-12-03",
+    "sha256": "db6fd6b924528b9af0d6bdb5e0a33209e348d384da3e309e72e4c4d44751fc78"
   }
 ]
