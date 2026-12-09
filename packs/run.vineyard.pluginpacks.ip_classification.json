@@ -5,9 +5,9 @@
   "author": "VINEYARD",
   "summary": "Classifies IP addresses as scanners, C2 and malware families, exposed offensive AI agent consoles, crawlers, anonymizers and non-routable space.",
   "repo": "Vineyard-Intelligence/pluginpack-ip-classification",
-  "ref": "59ffe62a22af1ad0fc361d1a0548565ac0f82213",
+  "ref": "cfebda32549e0ff57c6a95d8c509da649d541ce4",
   "path": "plugins/ip-classification.manifest.json",
-  "version": "1.4.1",
+  "version": "2.0.0",
   "platforms": [
     "web"
   ],
