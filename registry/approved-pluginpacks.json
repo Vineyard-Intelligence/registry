@@ -2198,6 +2198,18 @@
   {
     "identifier": "run.vineyard.pluginpacks.ip_classification",
     "repo": "Vineyard-Intelligence/pluginpack-ip-classification",
+    "ref": "5ef89d9647aba7da1ab0787b7a32f086a045645f",
+    "path": "plugins/ip-classification.manifest.json",
+    "version": "2.1.0",
+    "approved_at": "2026-12-09",
+    "sha256": "e9f8f5d59cc50d911308ee0eb36d56b0fc15032bd2a7d7f4e2fd1c03ebcd251d",
+    "bundle_sha256": {
+      "dist/pack.mjs": "fc0dc855d9469f5d9c388c5824adca9b994a274330629b43e6392ec199e84f6c"
+    }
+  },
+  {
+    "identifier": "run.vineyard.pluginpacks.ip_classification",
+    "repo": "Vineyard-Intelligence/pluginpack-ip-classification",
     "ref": "cfebda32549e0ff57c6a95d8c509da649d541ce4",
     "path": "plugins/ip-classification.manifest.json",
     "version": "2.0.0",
