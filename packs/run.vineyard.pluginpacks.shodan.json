@@ -5,9 +5,9 @@
   "author": "VINEYARD",
   "summary": "Shodan REST API lookups: IP host details, host search and result counts, passive DNS, forward and reverse DNS, and API credit status. Needs your own Shodan API key; only Shodan Search spends query credits.",
   "repo": "Vineyard-Intelligence/pluginpack-shodan",
-  "ref": "eb3aaca766d2b46c73800a6c1b422193aeb85948",
+  "ref": "526c0e5fd96b29e78c2644665a44600d17d958c5",
   "path": "plugins/shodan.manifest.json",
-  "version": "2.8.0",
+  "version": "2.8.1",
   "platforms": [
     "web"
   ],

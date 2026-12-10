@@ -5,9 +5,9 @@
   "author": "VINEYARD",
   "summary": "VirusTotal Premium pivots: port data/history, historical certs, WHOIS history, host files/URLs, file IOCs, relatives and sandbox behaviour, and Intelligence search from keys, certs, WHOIS, strings or similar files. Needs a Premium key. Desktop only.",
   "repo": "Vineyard-Intelligence/pluginpack-virustotal-premium",
-  "ref": "3226e1cd0ded13c32ce1d0897c3f19c0ef67e4b5",
+  "ref": "19196ba761e9d961e84c211b11299799b3c74f99",
   "path": "plugins/virustotal-premium.manifest.json",
-  "version": "0.7.0",
+  "version": "0.7.1",
   "platforms": [
     "desktop",
     "web"
