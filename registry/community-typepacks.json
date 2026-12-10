@@ -91,9 +91,9 @@
     "author": "VINEYARD",
     "summary": "Network-infrastructure and web OSINT entities (IPs, domains, URLs, hosts, ASNs, netblocks, DNS/WHOIS records, TLS certificates, SSH host keys, technologies, web fingerprints and tracking/ad-account identifiers) and their relationships.",
     "repo": "Vineyard-Intelligence/typepack-basic",
-    "ref": "106566dd8b870d9a383cea0ebc10d92ba647d807",
+    "ref": "64e6df4bd458cf718baf9d8a21c706c45c118f23",
     "path": "typepacks/infrastructure.json",
-    "version": "4.3.1",
+    "version": "4.3.2",
     "categories": [
       "infrastructure",
       "web"

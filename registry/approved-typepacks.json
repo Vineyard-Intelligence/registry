@@ -612,6 +612,15 @@
     "sha256": "dbdacba14a3425d0d8755fc1fe89584ea3e8006d4f744530f8d63a09d99b2675"
   },
   {
+    "identifier": "run.vineyard.typepacks.infrastructure",
+    "repo": "Vineyard-Intelligence/typepack-basic",
+    "ref": "64e6df4bd458cf718baf9d8a21c706c45c118f23",
+    "path": "typepacks/infrastructure.json",
+    "version": "4.3.2",
+    "approved_at": "2026-12-10",
+    "sha256": "fe06e891754b097210f93b556012a936939c9ebcb5d10a259e3388e2033d1bb4"
+  },
+  {
     "identifier": "run.vineyard.typepacks.social",
     "repo": "Vineyard-Intelligence/typepack-social",
     "ref": "f7b9780fd80469b6adb67ba86972543a1748b303",

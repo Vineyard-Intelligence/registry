@@ -4128,6 +4128,18 @@
     }
   },
   {
+    "identifier": "run.vineyard.pluginpacks.shodan",
+    "repo": "Vineyard-Intelligence/pluginpack-shodan",
+    "ref": "526c0e5fd96b29e78c2644665a44600d17d958c5",
+    "path": "plugins/shodan.manifest.json",
+    "version": "2.8.1",
+    "approved_at": "2026-12-10",
+    "sha256": "fd74357d8b3ca726e72e28d07a8855687cad48afa1fb45397eae9e0c8bce213f",
+    "bundle_sha256": {
+      "dist/pack.mjs": "21c3172eea900ed4841ff59ffddb94ccafe53abae97dc108724ba425aea58f77"
+    }
+  },
+  {
     "identifier": "run.vineyard.pluginpacks.stix_misp",
     "repo": "Vineyard-Intelligence/pluginpack-stix-misp",
     "ref": "46982b925926fdecae587d188180bd52abb27a21",
@@ -4949,6 +4961,18 @@
     "sha256": "af199561ce4e2eec85d6e91141e48148768463d885a571e472a181fc769b2d16",
     "bundle_sha256": {
       "dist/pack.mjs": "5be1054b61ee6b7152a120b772330f3f3118bfc56e7ddb8ca59dbcf832f0bf52"
+    }
+  },
+  {
+    "identifier": "run.vineyard.pluginpacks.virustotal_premium",
+    "repo": "Vineyard-Intelligence/pluginpack-virustotal-premium",
+    "ref": "19196ba761e9d961e84c211b11299799b3c74f99",
+    "path": "plugins/virustotal-premium.manifest.json",
+    "version": "0.7.1",
+    "approved_at": "2026-12-10",
+    "sha256": "4151172401a50f7c120204523f4ce6e3a165bed7b04985c6ada086a551432826",
+    "bundle_sha256": {
+      "dist/pack.mjs": "614819894c75889563e3457477aa1c483c4334fb719278aa1695054c7a50ff36"
     }
   },
   {
