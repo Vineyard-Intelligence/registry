@@ -171,6 +171,15 @@
     "sha256": "c691ae93a7baba974a1932d89c85820b03bc81447c16fc84a5448e84b9f358f4"
   },
   {
+    "identifier": "run.vineyard.skillpacks.account_identity_pivot",
+    "repo": "Vineyard-Intelligence/skillpack-account-identity-pivoting",
+    "ref": "0065c54447fc2ba7a01645a5b33abd658fc98e6d",
+    "path": "skillpacks/account-pivot.skill.json",
+    "version": "3.3.2",
+    "approved_at": "2026-12-11",
+    "sha256": "9fc6aa57a821481679747f92351df951091a067787c4fabff012169506dcaa28"
+  },
+  {
     "identifier": "run.vineyard.skillpacks.crypto_flow_tracing",
     "repo": "Vineyard-Intelligence/skillpack-crypto-flow-tracing",
     "ref": "e78f72960d97b6111794f446acee20bf842254b2",
