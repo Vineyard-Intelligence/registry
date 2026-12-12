@@ -180,6 +180,15 @@
     "sha256": "9fc6aa57a821481679747f92351df951091a067787c4fabff012169506dcaa28"
   },
   {
+    "identifier": "run.vineyard.skillpacks.account_identity_pivot",
+    "repo": "Vineyard-Intelligence/skillpack-account-identity-pivoting",
+    "ref": "1a590b7e6c76667a14d18f1d74eea6e8f0d71181",
+    "path": "skillpacks/account-pivot.skill.json",
+    "version": "3.4.0",
+    "approved_at": "2026-12-12",
+    "sha256": "230f2ef11fb32a16251879032880212251c3742cec11c261c66868431c3f27a0"
+  },
+  {
     "identifier": "run.vineyard.skillpacks.crypto_flow_tracing",
     "repo": "Vineyard-Intelligence/skillpack-crypto-flow-tracing",
     "ref": "e78f72960d97b6111794f446acee20bf842254b2",
@@ -414,6 +423,15 @@
     "sha256": "0f1ae9b57f6d2c96e57422a3bff1ecb24e6f29834f00712bcadd6aede3145e23"
   },
   {
+    "identifier": "run.vineyard.skillpacks.infra_pivot",
+    "repo": "Vineyard-Intelligence/skillpack-infrastructure-pivoting",
+    "ref": "2a7146ad5e031769c32ee420e7b11250f8da5a37",
+    "path": "skillpacks/infra-pivot.skill.json",
+    "version": "2.8.0",
+    "approved_at": "2026-12-12",
+    "sha256": "ee450e1e9a665c29fe46d308aac7f7b4c29633812663ce89c9fa6503386004e2"
+  },
+  {
     "identifier": "run.vineyard.skillpacks.infra_pivot_ko",
     "repo": "Vineyard-Intelligence/skillpack-infrastructure-pivoting-korean",
     "ref": "36bf9e0eca3e23e932b5ec88424729e3b791ffeb",
@@ -430,5 +448,14 @@
     "version": "0.3.0",
     "approved_at": "2026-12-11",
     "sha256": "69e66928661178f1146a1d550dea3c32e736c0396b863daae7a3615d7f42030e"
+  },
+  {
+    "identifier": "run.vineyard.skillpacks.infra_pivot_ko",
+    "repo": "Vineyard-Intelligence/skillpack-infrastructure-pivoting-korean",
+    "ref": "88df595302d06ea9529b960fe0c0141dfd877d04",
+    "path": "skillpacks/infra-pivot.ko.skill.json",
+    "version": "0.4.0",
+    "approved_at": "2026-12-12",
+    "sha256": "02fd721d3e82c394a5a8cfc9e2bccded2c982aeb416bcb2ee4b23dccb989d401"
   }
 ]
