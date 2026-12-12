@@ -5,7 +5,7 @@
   "author": "VINEYARD",
   "summary": "Expand one infrastructure indicator (IP/domain/cert) into its connected footprint, one hop at a time.",
   "repo": "Vineyard-Intelligence/skillpack-infrastructure-pivoting",
-  "ref": "77ec6125197ca18fe038048e92a3b8401512a60f",
+  "ref": "2a7146ad5e031769c32ee420e7b11250f8da5a37",
   "path": "skillpacks/infra-pivot.skill.json",
   "version": "2.8.0",
   "applies_to": [

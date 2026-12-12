@@ -5,7 +5,7 @@
   "author": "VINEYARD",
   "summary": "Turn one account or handle into the person's other accounts, and know when a shared username is NOT the same person.",
   "repo": "Vineyard-Intelligence/skillpack-account-identity-pivoting",
-  "ref": "0065c54447fc2ba7a01645a5b33abd658fc98e6d",
+  "ref": "1a590b7e6c76667a14d18f1d74eea6e8f0d71181",
   "path": "skillpacks/account-pivot.skill.json",
   "version": "3.4.0",
   "applies_to": [
