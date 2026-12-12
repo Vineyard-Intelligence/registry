@@ -56,9 +56,9 @@
     "author": "VINEYARD",
     "summary": "Expand one infrastructure indicator (IP/domain/cert) into its connected footprint, one hop at a time.",
     "repo": "Vineyard-Intelligence/skillpack-infrastructure-pivoting",
-    "ref": "2a7146ad5e031769c32ee420e7b11250f8da5a37",
+    "ref": "649308e9e268e94a43c6abc64f323b96ad193e63",
     "path": "skillpacks/infra-pivot.skill.json",
-    "version": "2.8.0",
+    "version": "2.9.0",
     "applies_to": [
       "infrastructure.ip_address",
       "infrastructure.domain",
@@ -76,9 +76,9 @@
     "author": "VINEYARD",
     "summary": "IP·도메인·인증서 하나에서 연결된 인프라를 한 홉씩 검증하며 확장한다.",
     "repo": "Vineyard-Intelligence/skillpack-infrastructure-pivoting-korean",
-    "ref": "88df595302d06ea9529b960fe0c0141dfd877d04",
+    "ref": "dc126015f699be6b95f788e73c5436377ce7ee48",
     "path": "skillpacks/infra-pivot.ko.skill.json",
-    "version": "0.4.0",
+    "version": "0.5.0",
     "applies_to": [
       "infrastructure.ip_address",
       "infrastructure.domain",

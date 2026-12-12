@@ -4152,6 +4152,18 @@
     }
   },
   {
+    "identifier": "run.vineyard.pluginpacks.shodan",
+    "repo": "Vineyard-Intelligence/pluginpack-shodan",
+    "ref": "d38c631bffd3d60d348d920086ae81409455b508",
+    "path": "plugins/shodan.manifest.json",
+    "version": "2.8.2",
+    "approved_at": "2026-12-12",
+    "sha256": "763155635f406f687a85c1890d8fd76bd1e9a0e478df2daf8595ed9fd60dfc97",
+    "bundle_sha256": {
+      "dist/pack.mjs": "59b1722be0628d56f2e109fcc8c463b6173ed8b549f207cbf90246e04ecc9514"
+    }
+  },
+  {
     "identifier": "run.vineyard.pluginpacks.stix_misp",
     "repo": "Vineyard-Intelligence/pluginpack-stix-misp",
     "ref": "46982b925926fdecae587d188180bd52abb27a21",
