@@ -5,9 +5,9 @@
   "author": "VINEYARD",
   "summary": "IP·도메인·인증서 하나에서 연결된 인프라를 한 홉씩 검증하며 확장한다.",
   "repo": "Vineyard-Intelligence/skillpack-infrastructure-pivoting-korean",
-  "ref": "88df595302d06ea9529b960fe0c0141dfd877d04",
+  "ref": "dc126015f699be6b95f788e73c5436377ce7ee48",
   "path": "skillpacks/infra-pivot.ko.skill.json",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "applies_to": [
     "infrastructure.ip_address",
     "infrastructure.domain",
