@@ -7,7 +7,7 @@
   "repo": "Vineyard-Intelligence/skillpack-account-identity-pivoting",
   "ref": "0065c54447fc2ba7a01645a5b33abd658fc98e6d",
   "path": "skillpacks/account-pivot.skill.json",
-  "version": "3.3.2",
+  "version": "3.4.0",
   "applies_to": [
     "identity.handle",
     "identity.account",

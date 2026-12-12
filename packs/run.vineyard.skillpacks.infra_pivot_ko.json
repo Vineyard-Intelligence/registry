@@ -7,7 +7,7 @@
   "repo": "Vineyard-Intelligence/skillpack-infrastructure-pivoting-korean",
   "ref": "f4034db5d620931238360b0c6827a2438bd214a1",
   "path": "skillpacks/infra-pivot.ko.skill.json",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "applies_to": [
     "infrastructure.ip_address",
     "infrastructure.domain",

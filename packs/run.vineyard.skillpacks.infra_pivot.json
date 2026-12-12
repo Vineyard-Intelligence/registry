@@ -7,7 +7,7 @@
   "repo": "Vineyard-Intelligence/skillpack-infrastructure-pivoting",
   "ref": "77ec6125197ca18fe038048e92a3b8401512a60f",
   "path": "skillpacks/infra-pivot.skill.json",
-  "version": "2.7.0",
+  "version": "2.8.0",
   "applies_to": [
     "infrastructure.ip_address",
     "infrastructure.domain",
