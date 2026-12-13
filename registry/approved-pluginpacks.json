@@ -912,6 +912,18 @@
     }
   },
   {
+    "identifier": "run.vineyard.pluginpacks.censys",
+    "repo": "Vineyard-Intelligence/pluginpack-censys",
+    "ref": "0aa6a69d829fe09418468085ce5819aca4327b33",
+    "path": "plugins/censys.manifest.json",
+    "version": "0.10.0",
+    "approved_at": "2026-12-13",
+    "sha256": "895a4952af4743cadb7680fb673ef62023faebbf6ae8a4f4baf7c48c86d38ef0",
+    "bundle_sha256": {
+      "dist/pack.mjs": "2e693998f22c2f45a7d150e38b0f7c45f9c2a94f4953d3b48ef3a7f9aa32f82b"
+    }
+  },
+  {
     "identifier": "run.vineyard.pluginpacks.chain_explorer",
     "repo": "Vineyard-Intelligence/pluginpack-chain-explorer",
     "ref": "be62fe35fffdbb76bff93514b125b18dd4dbf0da",
