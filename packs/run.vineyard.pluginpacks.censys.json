@@ -3,11 +3,11 @@
   "content_type": "vineyard:pluginpack",
   "name": "Censys (under test)",
   "author": "VINEYARD",
-  "summary": "Censys lookups with your own token: certificates, SSH host keys and services an IP presents; hosts sharing a certificate or key; CenQL searches. Desktop only. Registered by the VINEYARD operator for academic research. It may be removed in the future.",
+  "summary": "Censys lookups with your own token: certificates, SSH host keys and services an IP presents; CenQL searches; global group-by aggregations. Desktop only. Registered by the VINEYARD operator for academic research. It may be removed in the future.",
   "repo": "Vineyard-Intelligence/pluginpack-censys",
-  "ref": "babe194e9391ef46c2c9a025cbe3816a88d0f1d2",
+  "ref": "0aa6a69d829fe09418468085ce5819aca4327b33",
   "path": "plugins/censys.manifest.json",
-  "version": "0.9.3",
+  "version": "0.10.0",
   "platforms": [
     "desktop",
     "web"
@@ -17,7 +17,7 @@
     "graph_write": true,
     "secret_config": true
   },
-  "plugin_count": 2,
+  "plugin_count": 3,
   "icon": "scan-line",
   "desktop_only": "all",
   "typepacks": [
