@@ -754,6 +754,11 @@
     "services": [
       "telegram"
     ],
+    "status": {
+      "state": "withdrawn",
+      "reason": "Withdrawn by the operator. The Telegram collection service is no longer available; you can remove this pack from your project.",
+      "since": "2026-12-14"
+    },
     "verified": true
   },
   {
