@@ -141,9 +141,9 @@
     "author": "VINEYARD",
     "summary": "Censys lookups with your own token: certificates, SSH host keys and services an IP presents; CenQL searches; global group-by aggregations. Desktop only. Registered by the VINEYARD operator for academic research. It may be removed in the future.",
     "repo": "Vineyard-Intelligence/pluginpack-censys",
-    "ref": "0aa6a69d829fe09418468085ce5819aca4327b33",
+    "ref": "dd297ecf889a8632182b8a1117e13a1e6a0fe441",
     "path": "plugins/censys.manifest.json",
-    "version": "0.10.0",
+    "version": "0.10.1",
     "platforms": [
       "desktop",
       "web"
