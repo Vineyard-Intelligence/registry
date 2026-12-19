@@ -100,14 +100,21 @@ def repo_owner_id(repo):
     return int(github_api(repo_api(repo))["owner"]["id"])
 
 
-def repo_owner_error(entry, owners, owner_id):
+def repo_owner_error(entry, owners, owner_id, settled=frozenset()):
     """How the entry's repository owner contradicts the verified author, or None.
 
     `handle` is display text. The only comparison is the numeric id: logins are renameable and
     copyable; the account id is not. A listed author's pack must live in a repository owned by
     that id, otherwise a stranger can publish `run.vineyard.*` as `author: VINEYARD` from their
     own repository and both namespace/author strings would still match.
+
+    A withdrawn entry whose `(repo, ref)` is already settled on `origin/main` is exempt: its
+    repository may be made private or deleted after withdrawal (same rule as `ref_reachable_error`
+    and `verify_pinned.py`). A withdrawn entry introducing a NEW `(repo, ref)` is still checked.
     """
+    if (entry.get("status") or {}).get("state") == "withdrawn":
+        if (entry.get("repo", ""), entry.get("ref", "")) in settled:
+            return None
     author = entry.get("author")
     spec = owners.get(author)
     if not spec:
@@ -471,7 +478,7 @@ def main():
             asked += (entry.get("repo", ""), entry.get("ref", "")) not in settled
             problem = (
                 authorship_error(entry, owners)
-                or repo_owner_error(entry, owners, repo_owner_id)
+                or repo_owner_error(entry, owners, repo_owner_id, settled)
                 or ref_reachable_error(entry, home, settled)
                 or status_error(entry, by_id)
                 or dependency_error(entry, by_id)

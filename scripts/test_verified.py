@@ -122,6 +122,32 @@ def main():
         {"author": "VINEYARD", "repo": "Vineyard-Intelligence/missing"}, AUTH, unreachable
     )
 
+    # A withdrawn entry whose (repo, ref) is already settled on main is exempt even if its repo was
+    # later deleted or made private; a withdrawn entry bringing a NEW (repo, ref) is still checked.
+    settled = frozenset([("Vineyard-Intelligence/pluginpack-telegram", "a" * 40)])
+    assert repo_owner_error(
+        {
+            "author": "VINEYARD",
+            "repo": "Vineyard-Intelligence/pluginpack-telegram",
+            "ref": "a" * 40,
+            "status": {"state": "withdrawn"},
+        },
+        AUTH,
+        unreachable,
+        settled,
+    ) is None, "settled withdrawn pack stays valid after its repo is removed/made private"
+    assert repo_owner_error(
+        {
+            "author": "VINEYARD",
+            "repo": "Vineyard-Intelligence/pluginpack-telegram",
+            "ref": "b" * 40,
+            "status": {"state": "withdrawn"},
+        },
+        AUTH,
+        unreachable,
+        settled,
+    ), "withdrawn pack introducing a new ref must still prove repository ownership"
+
     # The live file carries both fields; a future edit that drops the id must fail here.
     import json
     here = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
