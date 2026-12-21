@@ -1,13 +1,13 @@
 {
   "identifier": "run.vineyard.skillpacks.infra_pivot_ko",
   "content_type": "vineyard:skillpack",
-  "name": "Infrastructure pivoting (Korean, under test)",
+  "name": "Infrastructure pivoting (Korean)",
   "author": "VINEYARD",
   "summary": "IP·도메인·인증서 하나에서 연결된 인프라를 한 홉씩 검증하며 확장한다.",
   "repo": "Vineyard-Intelligence/skillpack-infrastructure-pivoting-korean",
-  "ref": "42ff90218723d6ac2be699eb9b6040f0e2c4afd9",
+  "ref": "2b3788eeb8e483d5d9a077a41dd62bc915e2e5e4",
   "path": "skillpacks/infra-pivot.ko.skill.json",
-  "version": "0.8.1",
+  "version": "0.9.0",
   "applies_to": [
     "infrastructure.ip_address",
     "infrastructure.domain",
