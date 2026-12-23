@@ -468,6 +468,15 @@
     "sha256": "a74cdbc29d8648365a647b7cf713bc3eb9dc391a91ac7f1ccc648c5afe742a6d"
   },
   {
+    "identifier": "run.vineyard.skillpacks.infra_pivot",
+    "repo": "Vineyard-Intelligence/skillpack-infrastructure-pivoting",
+    "ref": "1745819426a3ab40e17663d39849c54f2cb06b53",
+    "path": "skillpacks/infra-pivot.skill.json",
+    "version": "2.13.0",
+    "approved_at": "2026-12-23",
+    "sha256": "8375a355e7e2f632ffef7b41378200339b594fc57fabc4d4416af8eb82e150b4"
+  },
+  {
     "identifier": "run.vineyard.skillpacks.infra_pivot_ko",
     "repo": "Vineyard-Intelligence/skillpack-infrastructure-pivoting-korean",
     "ref": "36bf9e0eca3e23e932b5ec88424729e3b791ffeb",
